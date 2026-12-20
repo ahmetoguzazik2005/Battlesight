@@ -15,9 +15,9 @@
   <img alt="Studio" src="https://img.shields.io/badge/studio-AOA-1f2937">
 </p>
 
-VIDEO_PLACEHOLDER
+https://github.com/user-attachments/assets/429aff1f-e44e-4df4-b1c0-499562b4efe9
 
-<sub>Trailer made from in-game footage. A 1080p copy is in <a href="media/battlesight-trailer-1080p.mp4"><code>media/</code></a>.</sub>
+<sub>Trailer made from in-game footage. Download in <a href="media/battlesight-trailer-1080p.mp4">1080p</a>.</sub>
 
 ---
 
